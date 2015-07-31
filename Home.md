@@ -1,0 +1,1 @@
+composer require "askedio/l5cp-user:dev-master"
